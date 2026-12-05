@@ -43,7 +43,7 @@
   },
   "dependencies": {
     "@phosphor-icons/web": "^2.1.2",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "idb": "^8.0.0"
   }
 }
