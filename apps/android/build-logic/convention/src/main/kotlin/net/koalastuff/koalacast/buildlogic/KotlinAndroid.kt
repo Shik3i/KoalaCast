@@ -15,6 +15,7 @@ import org.jetbrains.kotlin.gradle.dsl.KotlinAndroidProjectExtension
 internal fun Project.configureKotlinAndroid(extension: ApplicationExtension) {
     extension.apply {
         compileSdk = libs.int("compileSdk")
+        compileSdkMinor = libs.intOrNull("compileSdkMinor")
 
         defaultConfig {
             minSdk = libs.int("minSdk")
@@ -39,6 +40,7 @@ internal fun Project.configureKotlinAndroid(extension: ApplicationExtension) {
 internal fun Project.configureKotlinAndroid(extension: LibraryExtension) {
     extension.apply {
         compileSdk = libs.int("compileSdk")
+        compileSdkMinor = libs.intOrNull("compileSdkMinor")
 
         defaultConfig {
             minSdk = libs.int("minSdk")
