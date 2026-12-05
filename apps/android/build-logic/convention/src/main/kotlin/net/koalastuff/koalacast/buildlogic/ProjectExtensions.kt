@@ -12,4 +12,4 @@ val Project.libs: VersionCatalog
 fun VersionCatalog.int(alias: String): Int = findVersion(alias).get().requiredVersion.toInt()
 
 /** Optional integer version; null when the catalog has no such entry. */
-fun VersionCatalog.intOrNull(alias: String): Int? = findVersion(alias).orNull?.requiredVersion?.toInt()
+fun VersionCatalog.intOrNull(alias: String): Int? = findVersion(alias).map { it.requiredVersion.toInt() }.orElse(null)
