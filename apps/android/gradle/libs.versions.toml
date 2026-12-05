@@ -5,6 +5,8 @@ ksp = "2.3.14"
 hilt = "2.60.1"
 
 compileSdk = "37"
+# Android 17 ships minor API levels; androidx.compose 1.13 requires android-37.1.
+compileSdkMinor = "1"
 minSdk = "26"
 targetSdk = "36"
 

@@ -10,3 +10,6 @@ val Project.libs: VersionCatalog
     get() = extensions.getByType<VersionCatalogsExtension>().named("libs")
 
 fun VersionCatalog.int(alias: String): Int = findVersion(alias).get().requiredVersion.toInt()
+
+/** Optional integer version; null when the catalog has no such entry. */
+fun VersionCatalog.intOrNull(alias: String): Int? = findVersion(alias).orNull?.requiredVersion?.toInt()
