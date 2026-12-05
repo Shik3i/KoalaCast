@@ -26,8 +26,8 @@ android {
 
     defaultConfig {
         applicationId = "net.koalastuff.koalacast"
-        versionCode = 50
-        versionName = "0.11.10"
+        versionCode = 51
+        versionName = "0.11.11"
     }
 
     signingConfigs {
