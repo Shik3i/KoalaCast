@@ -448,18 +448,6 @@ private fun Scrubber(
                     dragValue?.let { onSeekTo((it * durationMs).toLong()) }
                     dragValue = null
                 },
-                thumb = {
-                    Box(
-                        modifier = Modifier.size(THUMB_DIAMETER),
-                    )
-                },
-                track = {
-                    Box(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(4.dp),
-                    )
-                },
             )
         }
         Row(
