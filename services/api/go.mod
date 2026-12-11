@@ -2,7 +2,7 @@ module github.com/Shik3i/KoalaCast/services/api
 
 go 1.26.10
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/SherClockHolmes/webpush-go v1.4.0
