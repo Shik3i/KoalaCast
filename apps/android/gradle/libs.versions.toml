@@ -1,8 +1,8 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.5.0"
-ksp = "2.3.15"
-hilt = "2.61"
+kotlin = "2.4.21"
+ksp = "2.3.14"
+hilt = "2.60.1"
 
 compileSdk = "37"
 # Android 17 ships minor API levels; androidx.compose 1.13 requires android-37.1.
