@@ -64,6 +64,11 @@ updates:
           - "com.android.tools.build:gradle"
           - "com.android.application"
           - "com.android.library"
+          # Kotlin stays out of the minor/patch group: a Kotlin bump drags the
+          # compiler metadata along, and Hilt only supports metadata 2.4.0
+          # so far -- the whole group went red. Kotlin gets its own PR.
+          - "org.jetbrains.kotlin*"
+          - "com.google.devtools.ksp*"
         update-types:
           - "minor"
           - "patch"
