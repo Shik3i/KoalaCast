@@ -49,7 +49,7 @@ RUN --mount=type=cache,target=/root/.cache/go-build,id=go-build-$TARGETPLATFORM 
     xx-verify koalacast
 
 # Stage 3: Minimal runtime image
-FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS runner
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS runner
 # Apply security fixes newer than the pinned base image before adding runtime packages.
 RUN apk upgrade --no-cache && apk add --no-cache ca-certificates sqlite-libs tzdata
 
